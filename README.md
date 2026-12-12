@@ -1,81 +1,24 @@
 # Python QR Code Converter
-
-A simple command-line QR code generator written in Python. It allows users to quickly convert text into a QR code and save it as either an **SVG** or **PNG** image using a graphical file save dialog.
+A simple command-line QR code generator written in Python. It allows users to quickly convert text into a QR code and save it as either an **SVG** or **PNG** image using default save dialog.
 
 ## Features
-
-* Generate QR codes from any text input.
-* Choose between:
-
-  * **Full QR Code**
-  * **Smallest QR Code Possible (Micro QR when supported)**
-* Export as:
-
-  * SVG
-  * PNG
-* Select a custom save location through a native Windows file dialog.
-* Lightweight and easy to use.
+* Generate QR codes from any text given.
+* Can choose between Full QR or Micro QR when supported:
+* Can export as either SVG or PNG file.
+* Select a custom save location through a native file saving dialog.
 
 ## Requirements
-
-* Python 3.10 or later (recommended)
-* Windows 10 or later
-
-> **Note:** Windows 8.1 and earlier may work but are not officially supported.
+* Latest version of Python assumed.
+* Any major Integrated Development Environment that support Python.
 
 ## Dependencies
-
 This project uses the following Python libraries:
-
-* segno
-* questionary
-* tkinter (included with most Python installations)
-
-Install the required packages with:
-
-```bash
-pip install segno questionary
-```
+* [Segno](https://pypi.org/project/segno/)
+* [questionary](https://pypi.org/project/questionary/)
+* tkinter
 
 ## Usage
-
-Run the program from the command line:
-
-```bash
-python main.py
-```
-
-The application will guide you through the following steps:
-
-1. Enter the text you want to convert into a QR code.
-2. Choose the QR code type:
-
-   * **Full QR**
-   * **Smallest QR Possible**
-3. Choose the output format:
-
-   * SVG
-   * PNG
-4. Select where to save the generated QR code.
-5. The program generates and saves the QR code.
-
-## Example
-
-```
-Welcome to QR Code Converter.
-This program is licensed under BSD-3-Clause license
-
-Enter your text below:
-https://example.com
-
-Full QR or smallest possible?
-> Full QR
-
-File type?
-> PNG
-
-success
-```
+Simply run the Python file itself with Python and the library installed or open it via any major IDE. The application will have intuitive instruction to guide your whole process:
 
 ## Project Structure
 
@@ -95,17 +38,16 @@ See the `LICENSE` file for the complete license text.
 
 ## Future Plans
 
-* Allow generating multiple QR codes without restarting the application.
-* Support additional output formats.
-* Add customizable QR code colors.
-* Add customizable image scale.
-* Improve error handling and user feedback.
-* Package the application as a standalone Windows executable.
+* [x] Allow generating multiple QR codes without restarting the application.
+* [ ] Support additional output formats.
+* [ ] Add customizable QR code colors.
+* [ ] Add customizable image scale.
+* [ ] Improve error handling and user feedback.
+* [ ] Package the application as a standalone Windows executable.
 
 ## Acknowledgements
-
 This project is built with:
-
 * **Segno** for QR code generation.
 * **Questionary** for interactive command-line prompts.
 * **Tkinter** for the native file save dialog.
+Thank you for the opensource community for building high quality Python library.
